@@ -62,6 +62,13 @@ Client code stays private, so each project has a public showcase with screenshot
 <sub>Coffee and matcha shop in Negombo: stir-the-foam hero, spin to win. Hand-built.</sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/tehan11109/yugen-showcase"><img src="https://raw.githubusercontent.com/tehan11109/yugen-showcase/main/media/desktop.jpg" alt="Yugen Solutions"></a>
+<br><b><a href="https://github.com/tehan11109/yugen-showcase">Yugen Solutions</a></b><br>
+<sub>Agency website with case studies and a journal. Astro.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/tehan11109/vaulttraco-showcase"><img src="https://raw.githubusercontent.com/tehan11109/vaulttraco-showcase/main/media/banner.jpg" alt="VaultTraco"></a>
 <br><b><a href="https://github.com/tehan11109/vaulttraco-showcase">VaultTraco</a></b><br>
 <sub>Personal finance app for iPhone, Android and the web. React Native + Expo.</sub>
