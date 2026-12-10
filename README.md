@@ -5,7 +5,7 @@
 **Freelance web designer and developer from Sri Lanka · Website by TA**
 
 I design and build fast, SEO-ready websites and web apps for businesses around the world:
-salons, bridal studios, wedding planners, local media, manufacturers and tech companies.
+salons, bridal studios, wedding planners, cafés, local media, manufacturers and tech companies.
 **You lead, I build.**
 
 [Portfolio](https://websitebyta.vercel.app) · [LinkedIn](https://www.linkedin.com/in/tehan-athaudage-663102382/) · [Instagram](https://www.instagram.com/websitebyta/) · [Facebook](https://www.facebook.com/Thalric1) · [Email](mailto:websitebyta@gmail.com) · [WhatsApp](https://wa.me/94761629355)
@@ -55,13 +55,23 @@ Client code stays private, so each project has a public showcase with screenshot
 <sub>Billing and management system for tea leaf dealers. React.</sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/tehan11109/foam-showcase"><img src="https://raw.githubusercontent.com/tehan11109/foam-showcase/main/media/desktop.jpg" alt="FOAM"></a>
+<br><b><a href="https://github.com/tehan11109/foam-showcase">FOAM</a></b><br>
+<sub>Coffee and matcha shop in Negombo: stir-the-foam hero, spin to win. Hand-built.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/tehan11109/vaulttraco-showcase"><img src="https://raw.githubusercontent.com/tehan11109/vaulttraco-showcase/main/media/banner.jpg" alt="VaultTraco"></a>
+<br><b><a href="https://github.com/tehan11109/vaulttraco-showcase">VaultTraco</a></b><br>
+<sub>Personal finance app for iPhone, Android and the web. React Native + Expo.</sub>
+</td>
+</tr>
 </table>
-
-Also: **[VaultTraco](https://github.com/tehan11109/vaulttraco-showcase)**, a personal finance app for iPhone, Android and the web (React Native + Expo).
 
 ## What I work with
 
-Next.js · React · TypeScript · React Native / Expo · Node.js · Express · Prisma · PostgreSQL · Payload CMS · Sanity · HTML / CSS / JavaScript · Vercel · technical SEO and structured data
+Next.js · Astro · React · TypeScript · React Native / Expo · Node.js · Express · Prisma · PostgreSQL · Payload CMS · Sanity · HTML / CSS / JavaScript · Vercel · technical SEO and structured data
 
 ## Work with me
 
